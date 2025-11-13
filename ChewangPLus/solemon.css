@@ -1,0 +1,421 @@
+/* Color Palette */
+:root {
+    --color-brown-dark: #6e4c49;
+    --color-brown-medium: #a87e74;
+    --color-pink-light: #f5f0f3;
+    --color-beige-light: #f5f2e8;
+    --color-text-dark: #3a3a3a;
+    --color-tag-light: #f8e5e1;
+
+    --font-primary: 'Montserrat', sans-serif;
+}
+
+/* Global Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--color-text-dark);
+    line-height: 1.6;
+    background-color: var(--color-beige-light);
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+p {
+    font-weight: 300;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: 1px solid var(--color-brown-medium);
+    background: transparent;
+    color: var(--color-brown-medium);
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--color-brown-medium);
+    color: white;
+}
+
+/* ------------------------------------ */
+/* Section 1: Hero / Journey Beyond */
+/* ------------------------------------ */
+
+.hero-section {
+    background-color: var(--color-beige-light);
+    overflow: hidden;
+    padding: 0;
+    position: relative;
+}
+
+.hero-image-container {
+    height: 60vh;
+    background: url('https://picsum.photos/1600/800?random=17') no-repeat center center/cover;
+    /* This needs to match the pool image from the screenshot */
+    clip-path: ellipse(110% 80% at 50% 0%); /* Creates the slight curve at the bottom */
+}
+
+.hero-content {
+    text-align: center;
+    padding: 40px 5%;
+    transform: translateY(-50px); /* Move content up slightly to overlap image */
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 400; /* Lighter font weight for the style */
+    color: var(--color-brown-medium);
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-tagline {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 1rem;
+    color: var(--color-text-dark);
+}
+
+.btn-explore {
+    background-color: var(--color-brown-medium);
+    color: white;
+}
+.btn-explore:hover {
+    background-color: var(--color-brown-dark);
+    border-color: var(--color-brown-dark);
+}
+
+/* ------------------------------------ */
+/* Section 2: About Solemn Footprints */
+/* ------------------------------------ */
+
+.about-section {
+    background-color: var(--color-brown-medium);
+    color: white;
+    padding: 80px 5%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-content {
+    flex: 2;
+    max-width: 60%;
+}
+
+.about-title {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.about-main-text {
+    font-size: 1.3rem;
+    margin-bottom: 50px;
+    max-width: 80%;
+}
+
+.about-mission {
+    text-align: right;
+    max-width: 90%;
+    margin-left: auto;
+}
+
+.about-mission p {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.btn-learn-more {
+    color: white;
+    border-color: white;
+}
+.btn-learn-more:hover {
+    background-color: white;
+    color: var(--color-brown-medium);
+}
+
+.about-image-container {
+    flex: 1;
+    min-width: 400px;
+    height: 450px;
+    background: url('https://picsum.photos/600/900?random=18') no-repeat center center/cover;
+    border-radius: 10px;
+    overflow: hidden;
+    /* Adjust based on the screenshot position */
+    align-self: flex-end;
+    transform: translateY(50px);
+}
+
+/* ------------------------------------ */
+/* Section 3: Gallery / Destinations */
+/* ------------------------------------ */
+
+.gallery-section {
+    background-color: var(--color-brown-dark);
+    padding: 100px 0 80px;
+    color: white;
+}
+
+.gallery-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.gallery-title {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.gallery-subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-top: 15px;
+}
+
+.destination-card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    /* Create the alternating dark/light background strips */
+    background-color: var(--color-brown-medium); 
+    padding: 40px 0;
+}
+/* Alternate background strips */
+.destination-africa, .destination-europe { background-color: var(--color-brown-dark); }
+
+
+.image-block {
+    flex: 1.5;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.text-block {
+    flex: 1;
+    min-width: 400px;
+    background-color: var(--color-pink-light);
+    color: var(--color-text-dark);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Specific Destination Images */
+.destination-europe .image-block {
+    background-image: url('https://picsum.photos/800/600?random=19');
+    margin-right: -100px; /* Overlap effect */
+}
+.destination-asia .image-block {
+    background-image: url('https://picsum.photos/800/600?random=20');
+    margin-left: -100px; /* Overlap effect */
+}
+.destination-africa .image-block {
+    background-image: url('https://picsum.photos/800/600?random=21');
+    margin-right: -100px; /* Overlap effect */
+}
+
+/* Text Block Positioning */
+.text-left {
+    order: 1;
+    margin-left: 5%;
+    margin-right: 50px;
+}
+.image-right {
+    order: 2;
+    margin-right: 5%;
+}
+.text-right {
+    order: 2;
+    margin-left: 50px;
+    margin-right: 5%;
+}
+.image-left {
+    order: 1;
+    margin-left: 5%;
+}
+
+.text-block .tag {
+    background-color: var(--color-tag-light);
+    color: var(--color-brown-medium);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.text-block h3 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.text-block p {
+    font-size: 1rem;
+    font-weight: 400;
+    max-width: 80%;
+}
+
+
+/* ------------------------------------ */
+/* Footer */
+/* ------------------------------------ */
+
+.main-footer {
+    background-color: var(--color-beige-light);
+    padding: 50px 5%;
+    color: var(--color-text-dark);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 0.9rem;
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.map-icon {
+    /* Simple placeholder for the map icon */
+    width: 80px;
+    height: 80px;
+    border: 3px solid var(--color-brown-medium);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    /* Drawing the icon with border/box-shadow */
+    position: relative;
+}
+.map-icon::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    border: 2px dashed var(--color-brown-medium);
+}
+
+
+.footer-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-brown-medium);
+    margin-bottom: 10px;
+}
+
+.footer-contact p {
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 5px;
+    transition: color 0.3s;
+}
+.footer-links a:hover {
+    color: var(--color-brown-medium);
+}
+
+.footer-copyright {
+    text-align: right;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .destination-card {
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+    .text-block, .image-block {
+        margin: 0;
+        width: 100%;
+        min-width: unset;
+        height: auto;
+    }
+    .text-left, .image-right, .text-right, .image-left {
+        order: unset;
+        margin: 0;
+    }
+    .text-block {
+        margin-bottom: 20px;
+    }
+    .destination-asia .image-block {
+        order: -1; /* Place image above text for mobile */
+    }
+    .image-block {
+        height: 350px;
+    }
+}
+
+@media (max-width: 800px) {
+    .about-section {
+        flex-direction: column;
+    }
+    .about-content {
+        max-width: 100%;
+        order: 2;
+    }
+    .about-image-container {
+        min-width: 100%;
+        height: 300px;
+        transform: none;
+        align-self: auto;
+        margin-bottom: 20px;
+        order: 1;
+    }
+    .about-mission {
+        text-align: left;
+        max-width: 100%;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-logo {
+        align-items: center;
+    }
+    .footer-copyright {
+        text-align: center;
+    }
+}

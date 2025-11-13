@@ -1,0 +1,412 @@
+/* Global Styles & Font Setup */
+:root {
+    --color-dark: #333;
+    --color-green: #597d4d;
+    --color-light-grey: #f8f8f8;
+    --font-script: 'Dancing Script', cursive;
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+}
+
+.script-font {
+    font-family: var(--font-script);
+    font-size: 3rem;
+    color: var(--color-green);
+    font-weight: normal;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--color-dark);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-dark);
+}
+
+section {
+    padding: 40px 5% 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Header Styling */
+.main-header {
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.nav-menu a {
+    margin-left: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--color-green);
+}
+
+.header-utils span {
+    font-size: 0.8rem;
+    color: var(--color-dark);
+}
+
+/* Hero Section */
+.hero-section {
+    height: 70vh;
+    background: url('https://picsum.photos/1600/1000?') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.2); /* Subtle dark overlay */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-text h1 {
+    font-family: var(--font-script);
+    font-size: 5rem;
+    font-weight: normal;
+    line-height: 0.8;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-text p.tagline {
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Programs Section */
+.programs-section {
+    display: flex;
+    gap: 20px;
+    padding: 80px 5%;
+    align-items: flex-start;
+}
+
+.program-category {
+    flex: 0 0 250px; /* Fixed width for text column */
+}
+
+.explore-btn {
+    display: inline-block;
+    color: var(--color-green);
+    font-weight: 600;
+    margin-top: 10px;
+    border-bottom: 2px solid var(--color-green);
+    padding-bottom: 2px;
+}
+
+.program-cards-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.program-card {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.program-card-australia { background-image: url('https://picsum.photos/400/400?random=2'); }
+.program-card-japan { background-image: url('https://picsum.photos/400/400?random=3'); }
+.program-card-china { background-image: url('https://picsum.photos/400/400?random=4'); }
+.program-card-germany { background-image: url('https://picsum.photos/400/400?random=5'); }
+
+.program-card-australia .card-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.card-title-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background: var(--color-light-grey);
+    text-align: center;
+    padding-top: 20px;
+}
+
+.testimonials-section .subtitle {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.testimonial-container {
+    display: flex;
+    overflow-x: scroll; /* For a horizontal scroll/slider effect */
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding: 20px;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.testimonial-card {
+    flex: 0 0 45%; /* Two cards visible at a time */
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    min-width: 450px; /* Control card size */
+}
+
+.testimonial-card .stars {
+    color: orange;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.testimonial-card p {
+    margin-bottom: 20px;
+}
+
+.participant-info {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.participant-info img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 2px solid white;
+    outline: 2px solid var(--color-green);
+}
+
+.participant-info .name {
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* Slider Arrows (Conceptual) */
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 1.5rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+.left-arrow { left: 2%; }
+.right-arrow { right: 2%; }
+
+/* Cool Cities Section */
+.cool-cities-section {
+    background: url('https://picsum.photos/1600/800?random=6') no-repeat center bottom/cover;
+    height: 70vh;
+    display: flex;
+    align-items: flex-end;
+    padding: 0;
+}
+
+.city-cards-scroll {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    padding: 20px 5%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    align-items: flex-end;
+}
+
+.cool-cities-title {
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-right: 30px;
+    align-self: flex-start;
+    padding-top: 120px;
+    flex-shrink: 0;
+}
+
+.city-card {
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    background: var(--bg) no-repeat center center/cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+    flex-shrink: 0;
+    transition: transform 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.city-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Footer Styling */
+.main-footer {
+    background: var(--color-dark);
+    color: #ccc;
+    padding: 40px 5%;
+    font-size: 0.9rem;
+}
+
+.footer-content-grid {
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 1fr);
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #444;
+}
+
+.footer-brand .logo {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-links h4 {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-family: var(--font-sans);
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.footer-links li:hover {
+    color: var(--color-green);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    color: #666;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 992px) {
+    .programs-section {
+        flex-direction: column;
+    }
+
+    .program-category {
+        flex: auto;
+        margin-bottom: 20px;
+    }
+
+    .program-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+    }
+    .nav-menu a {
+        margin: 0 10px;
+    }
+    .program-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .testimonial-card {
+        min-width: 90vw;
+    }
+    .footer-content-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+}
